@@ -210,8 +210,10 @@ body.biz-lock { overflow: hidden; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .hero__lead {
-  font-size: clamp(18px, 2.2vw, 24px); font-weight: 700;
-  color: var(--text); margin-bottom: 12px; max-width: 560px;
+  font-size: clamp(19px, 2.3vw, 26px); font-weight: 800;
+  background: linear-gradient(100deg, #e8c989 0%, var(--gold-2) 45%, #f0d9a4 70%, var(--gold-2) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  margin-bottom: 12px; max-width: 560px;
 }
 .hero__sub { color: var(--muted); font-size: 17px; margin-bottom: 34px; max-width: 520px; }
 
