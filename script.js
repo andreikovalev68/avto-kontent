@@ -2,6 +2,27 @@
 (function () {
   "use strict";
 
+  /* Окно «Бизнес машина» */
+  var bizmodal = document.getElementById("bizmodal");
+  function openBiz() {
+    bizmodal.hidden = false;
+    document.body.classList.add("biz-lock");
+    bizmodal.querySelector(".bizmodal__dialog").scrollTop = 0;
+  }
+  function closeBiz() {
+    bizmodal.hidden = true;
+    document.body.classList.remove("biz-lock");
+  }
+  document.querySelectorAll("[data-open-biz]").forEach(function (b) {
+    b.addEventListener("click", openBiz);
+  });
+  document.querySelectorAll("[data-close-biz]").forEach(function (b) {
+    b.addEventListener("click", closeBiz);
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !bizmodal.hidden) { closeBiz(); }
+  });
+
   /* Шапка при скролле */
   var header = document.querySelector(".header");
   function onScroll() {
