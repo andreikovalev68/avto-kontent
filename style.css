@@ -364,6 +364,37 @@ img { max-width: 100%; height: auto; display: block; }
   background: rgba(201, 163, 92, 0.10);
 }
 
+/* контакты в финальном блоке */
+.final__contacts { margin-top: 38px; }
+.final__phone {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-h); font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 40px);
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  padding-bottom: 12px;
+  background: linear-gradient(120deg, #f4e3b8 20%, var(--gold-2) 45%, var(--gold) 90%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: phoneGlow 3s ease-in-out infinite;
+}
+@keyframes phoneGlow {
+  0%, 100% { filter: drop-shadow(0 0 6px rgba(201, 163, 92, 0.25)); }
+  50% { filter: drop-shadow(0 0 18px rgba(233, 211, 160, 0.55)); }
+}
+.final__wave {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  width: 100%; height: 12px;
+}
+.final__wave path {
+  stroke-dasharray: 22 12;
+  animation: waveRun 2.2s linear infinite;
+}
+@keyframes waveRun {
+  to { stroke-dashoffset: -68; }
+}
+.final__btns { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 22px; }
+
 /* форма */
 .form {
   background: linear-gradient(165deg, var(--glass-strong), var(--glass));
